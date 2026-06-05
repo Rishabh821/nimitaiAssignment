@@ -1,0 +1,20 @@
+# Backend (Python)
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.env
+
+# Frontend (Node.js)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+*.log
